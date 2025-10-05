@@ -1,0 +1,110 @@
+# --- Arquivo .gitignore para TCC com Python e I.A. ---
+
+# 1. Ambientes Virtuais
+# Nunca adicione sua pasta de ambiente virtual (venv, env, .venv, etc.)
+# Ela contém pacotes específicos da sua máquina e pode ser muito grande.
+# Em vez disso, compartilhe o arquivo requirements.txt
+/venv/
+/env/
+/.env/
+/.venv/
+/lib/
+/lib64/
+/include/
+/bin/
+/Scripts/
+
+# 2. Dados e Datasets
+# Datasets podem ser muito grandes. É melhor armazená-los em outro lugar
+# (Google Drive, S3, etc.) e explicar no README como baixá-los.
+# Se precisar versionar arquivos pequenos, remova a linha correspondente.
+/data/
+/datasets/
+/dataset/
+*.csv
+*.json
+*.jsonl
+*.xml
+*.parquet
+*.xls
+*.xlsx
+*.db
+*.sqlite3
+
+# 3. Modelos de Machine Learning, Checkpoints e Outputs
+# Modelos treinados e checkpoints são arquivos binários muito grandes.
+# Eles não devem estar no Git.
+/models/
+/model/
+/saved_models/
+/checkpoints/
+/output/
+/results/
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+*.weights
+
+# 4. Logs e Arquivos de Experimentos
+# Arquivos de log e saídas de ferramentas como TensorBoard.
+/logs/
+/runs/
+/tensorboard_logs/
+*.log
+*.tfevents.*
+
+# 5. Arquivos de Cache e Compilados do Python
+# Arquivos gerados pelo interpretador Python.
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 6. Arquivos de Configuração e Segredos (MUITO IMPORTANTE)
+# Nunca envie chaves de API, senhas ou outras informações sensíveis.
+# Use variáveis de ambiente.
+.env
+*.env
+config.ini
+credentials.json
+secrets.yaml
+*.[sS][eE][cC][rR][eE][tT]*
+
+# 7. IDEs e Editores de Código
+# Configurações específicas do seu ambiente de desenvolvimento.
+.idea/      # PyCharm, IntelliJ
+.vscode/    # Visual Studio Code
+.project
+.pydevproject
+.spyderproject
+.ropeproject
+
+# 8. Jupyter Notebooks
+# Checkpoints automáticos do Jupyter.
+.ipynb_checkpoints
+
+# 9. Arquivos de Build e Distribuição
+# Gerados ao empacotar seu projeto.
+/dist/
+/build/
+*.egg-info/
+*.egg
+
+# 10. Arquivos de Sistema Operacional
+# Arquivos gerados pelo seu SO.
+.DS_Store          # macOS
+Thumbs.db          # Windows
+desktop.ini        # Windows
+._*
+
+# 11. Outros
+# Arquivos temporários e de backup.
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
